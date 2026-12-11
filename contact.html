@@ -295,6 +295,18 @@
         color:var(--faint);font-size:.87rem;font-weight:500;
       }
     </style>
+      <!-- connecto-hreflang -->
+    <link rel="alternate" hreflang="fr" href="https://connectotul.github.io/contact.html" />
+    <link rel="alternate" hreflang="en" href="https://connectotul.github.io/contact-en.html" />
+    <link rel="alternate" hreflang="x-default" href="https://connectotul.github.io/contact.html" />
+<style id="connecto-lang-css">
+.lang-switch{display:inline-flex;align-items:center;gap:2px;border:1px solid rgba(120,170,255,.35);border-radius:999px;padding:3px;background:rgba(0,10,74,.45);flex:none}
+.lang-switch a,.lang-switch span{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:30px;padding:2px 8px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-decoration:none;color:#9db8e8;line-height:1}
+.lang-switch a:hover{color:#fff;background:rgba(0,194,240,.14)}
+.lang-switch .lang-active{color:#fff;background:#0044AE;box-shadow:inset 0 0 0 1px rgba(0,194,240,.45)}
+@media (max-width:640px){.lang-switch a,.lang-switch span{min-width:30px;min-height:28px;padding:2px 6px;font-size:.75rem}}
+</style>
+<script id="connecto-lang-pref">(function(){try{var p=localStorage.getItem('connecto-lang');if(p!=='en'&&p!=='fr')return;var f=(location.pathname.split('/').pop()||'index.html');var known=['index.html','services.html','realisations.html','contact.html','index-en.html','services-en.html','realisations-en.html','contact-en.html'];if(known.indexOf(f)===-1)return;var en=/-en\.html$/.test(f);if(p==='en'&&!en){location.replace(f.replace(/\.html$/,'-en.html'));}else if(p==='fr'&&en){location.replace(f.replace(/-en\.html$/,'.html'));}}catch(e){}})();</script>
   </head>
   <body>
 
@@ -310,6 +322,7 @@
           <a href="realisations.html">Réalisations</a>
           <a href="contact.html" aria-current="page">Contact</a>
         </nav>
+        <nav class="lang-switch" aria-label="Langue / Language"><span class="lang-active" aria-current="true">FR</span><a href="contact-en.html" hreflang="en" lang="en" aria-label="English version" onclick="try{localStorage.setItem('connecto-lang','en')}catch(e){}">EN</a></nav>
         <a class="btn btn-wa-head js-wa" href="https://wa.me/261324264379?text=Bonjour%20Connecto%2C%20je%20veux%20commander." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.13.27-.55.27-1.02.19-1.13-.08-.1-.31-.16-.56-.29z"/></svg>
           Commander sur WhatsApp
