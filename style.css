@@ -84,6 +84,9 @@ footer{border-top:1px solid var(--bord);background:rgba(4,6,42,.85);padding:58px
 .bas{border-top:1px solid rgba(255,255,255,.09);margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--doux);font-size:.87rem}
 .wa-flottant{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#25D366,#128C4B);display:grid;place-items:center;font-size:1.7rem;box-shadow:0 14px 34px rgba(0,0,0,.5);transition:.25s}
 .wa-flottant:hover{transform:scale(1.1)}
+.haut-flottant{position:fixed;right:27px;bottom:94px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,200,240,.55);background:linear-gradient(135deg,#123CCB,#087DEB);color:#fff;font-size:1.35rem;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 30px rgba(8,125,235,.45);opacity:0;visibility:hidden;transform:translateY(14px);transition:.3s}
+.haut-flottant.visible{opacity:1;visibility:visible;transform:none}
+.haut-flottant:hover{background:linear-gradient(135deg,#087DEB,#00C8F0);transform:translateY(-3px)}
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.visible{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}

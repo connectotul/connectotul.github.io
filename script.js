@@ -12,3 +12,7 @@ const form=document.getElementById('form-contact');
 if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);
  const txt=form.dataset.intro+'\n'+form.dataset.nom+': '+d.get('nom')+'\n'+form.dataset.sujet+': '+d.get('sujet')+'\n'+d.get('message');
  window.open('https://wa.me/261324264379?text='+encodeURIComponent(txt),'_blank');});
+const haut=document.querySelector('.haut-flottant');
+if(haut){const maj=()=>haut.classList.toggle('visible',window.scrollY>400);
+ addEventListener('scroll',maj,{passive:true});maj();
+ haut.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));}
