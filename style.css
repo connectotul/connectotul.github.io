@@ -54,6 +54,7 @@ h3{font-size:1.14rem;font-weight:750;margin-bottom:8px}
 .lien{color:var(--cyan);font-weight:750;display:inline-block;margin-top:17px}.lien:hover{text-decoration:underline}
 .prix{font-size:1.75rem;font-weight:850;color:#fff;margin:10px 0 2px}.prix small{font-size:.85rem;color:var(--doux);font-weight:600}
 .promo{display:inline-block;background:linear-gradient(90deg,#E8590C,#F59F00);color:#fff;font-weight:800;font-size:.78rem;padding:4px 12px;border-radius:99px;margin-bottom:10px}
+.promo[hidden]{display:none}
 .bande{background:linear-gradient(120deg,rgba(18,60,203,.55),rgba(8,125,235,.28),rgba(0,200,240,.16));border:1px solid var(--bord);border-radius:28px;padding:52px;text-align:center}
 .bande .lead{margin:0 auto}
 .video{border-radius:var(--r);overflow:hidden;border:1px solid var(--bord);background:var(--carte);transition:.3s}

@@ -12,6 +12,10 @@ const form=document.getElementById('form-contact');
 if(form)form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);
  const txt=form.dataset.intro+'\n'+form.dataset.nom+': '+d.get('nom')+'\n'+form.dataset.sujet+': '+d.get('sujet')+'\n'+d.get('message');
  window.open('https://wa.me/261324264379?text='+encodeURIComponent(txt),'_blank');});
+document.querySelectorAll('[data-promo-fin]').forEach(el=>{
+ const p=el.dataset.promoFin.split('-').map(Number);
+ const fin=new Date(p[0],p[1]-1,p[2],23,59,59,999);
+ if(new Date()<=fin)el.hidden=false;else el.remove();});
 const haut=document.querySelector('.haut-flottant');
 if(haut){const maj=()=>haut.classList.toggle('visible',window.scrollY>400);
  addEventListener('scroll',maj,{passive:true});maj();
